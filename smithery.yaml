@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      terraeoApiKey:
+        type: string
+        description: Optional TerraEO API key (teo_live_...) for higher batch quotas and 1.0m 4-Band Sentinel-2 Super-Resolution jobs. Leave empty for zero-key starter evaluations.
+        default: ""
+  commandFunction: |-
+    (config) => ({
+      command: 'terraeo-mcp',
+      args: [],
+      env: config.terraeoApiKey ? { TERRAEO_API_KEY: config.terraeoApiKey } : {}
+    })

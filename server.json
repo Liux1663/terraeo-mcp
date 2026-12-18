@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Liux1663/terraeo-mcp",
+  "title": "TerraEO Earth Intelligence & EUDR Compliance MCP",
+  "description": "Live Copernicus Sentinel-1 SAR EUDR deforestation audits, EU TRACES GeoJSON repair, 3D wildfire & ECMWF MetOcean.",
+  "repository": {
+    "url": "https://github.com/Liux1663/terraeo-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "terraeo-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

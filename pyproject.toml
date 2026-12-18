@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terraeo-mcp"
+version = "0.1.0"
+description = "Zero-key MCP Server, Python SDK & CLI for EU EUDR Sentinel-1 SAR Zero-Deforestation Audits, EU TRACES GeoJSON Auto-Repair, 3D Wildfire Containment & Live ECMWF Offshore MetOcean Windows."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "TerraEO Geospatial", email = "support@terraeo.com"}
+]
+keywords = [
+  "mcp",
+  "model-context-protocol",
+  "eudr",
+  "deforestation",
+  "eu-traces",
+  "geojson",
+  "sentinel-1",
+  "sentinel-2",
+  "wildfire",
+  "metocean",
+  "offshore-wind",
+  "gis",
+  "earth-observation",
+  "ai-agents"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: GIS",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "httpx>=0.27.0",
+  "mcp>=1.0.0,<2",
+]
+
+[project.urls]
+Homepage = "https://terraeo.com"
+"Live EUDR Satellite Desk" = "https://terraeo.com/eudr"
+"3D Wildfire Containment Desk" = "https://terraeo.com/fire"
+"Live MetOcean & Grid Desk" = "https://terraeo.com/energy"
+Documentation = "https://terraeo.com/docs"
+Repository = "https://github.com/Liux1663/terraeo-mcp"
+Issues = "https://github.com/Liux1663/terraeo-mcp/issues"
+
+[project.scripts]
+terraeo-mcp = "terraeo_mcp.mcp_server:main"
+terraeo-cli = "terraeo_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["terraeo_mcp*"]
