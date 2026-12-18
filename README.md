@@ -1,6 +1,7 @@
 # TerraEO MCP Server (`terraeo-mcp`)
 
 [![Platform](https://img.shields.io/badge/Live_Platform-terraeo.com-0ea5e9)](https://terraeo.com)
+[![Glama MCP](https://glama.ai/mcp/servers/Liux1663/terraeo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liux1663/terraeo-mcp)
 [![EUDR Desk](https://img.shields.io/badge/EU_EUDR_SAR-Live_Desk-10b981)](https://terraeo.com/eudr)
 [![MCP](https://img.shields.io/badge/MCP-FastMCP_Stdio-6366f1)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
@@ -72,6 +73,18 @@ terraeo-mcp
 - *"Check if this Indonesian rubber plantation polygon complies with EU EUDR 2023/1115 using Sentinel-1 radar and return a repaired EU TRACES GeoJSON: `{\"type\":\"Polygon\",\"coordinates\":[[[101.42,-0.53],[101.43,-0.53],[101.43,-0.52],[101.42,-0.52],[101.42,-0.53]]]}`"*
 - *"Check live 72-hour offshore wind CTV safe transfer windows at Dogger Bank (`54.85, 3.12`) and estimate standby charter savings."*
 - *"Design a 3.5 km wildfire fuel-break corridor for a 150 MW solar facility at `35.128, -119.442` under 14 m/s SW winds."*
+
+---
+
+## Try Online via Glama MCP Directory & Inspector
+
+You can inspect `terraeo-mcp` before installing locally on the official **[Glama MCP Server Listing](https://glama.ai/mcp/servers/Liux1663/terraeo-mcp)**:
+- Browse all 9 exposed geospatial & climate-physics tools and check the server's automated quality & security score;
+- Test tool calls interactively online using **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**.
+
+<a href="https://glama.ai/mcp/servers/Liux1663/terraeo-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/Liux1663/terraeo-mcp/badges/card.svg" alt="TerraEO MCP server on Glama" />
+</a>
 
 ---
 
